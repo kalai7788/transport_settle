@@ -1,0 +1,9 @@
+name: transport_settle
+description: Filter brief transport losses and duplicate interface events in Dart and Flutter streams with a bounded grace period for network handovers.
+version: 0.1.0
+repository: https://github.com/kalai7788/transport_settle
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dev_dependencies:
+  fake_async: ^1.3.1
+  test: ^1.25.0
